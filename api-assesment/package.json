@@ -1,0 +1,13 @@
+{
+  "name": "inventory-api",
+  "version": "1.0.0",
+  "description": "Simple inventory API using Node.js http and filesystem (no framework)",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

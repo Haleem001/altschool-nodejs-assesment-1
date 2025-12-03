@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "T-shirts",
+    "price": 12000,
+    "size": "l"
+  },
+  {
+    "id": 2,
+    "name": "P-Cap",
+    "price": 1200,
+    "size": "l"
+  },
+  {
+    "id": 3,
+    "name": "Short trouser",
+    "price": 7000,
+    "size": "l"
+  }
+]
